@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>在线浏览 · 李岩松作品索引</title>
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body class="viewer">
+
+<div class="vbar">
+  <a class="vback" href="index.html">&#8592; 返回索引</a>
+  <div class="vtitle" id="vtitle">加载中…<small id="vhost"></small></div>
+  <a class="vopen" id="vopen" href="index.html" target="_blank" rel="noopener">原站打开 &#8599;</a>
+</div>
+
+<div class="vstage">
+  <div class="vloading" id="vloading">
+    <div>
+      <div class="ring"></div>
+      正在载入内容…<br>
+      <span style="font-size:12px;opacity:.7">首次打开可能需要几秒钟</span>
+    </div>
+  </div>
+  <div class="verror" id="verror">
+    <div>
+      <b>这个页面没法内嵌显示</b>
+      对方站点可能禁止了 iframe 嵌入，或需要登录 / 开启 WebGL。<br>
+      请点右上角「原站打开」，或 <a href="index.html" style="color:#ffb391">返回索引</a>。
+    </div>
+  </div>
+  <iframe id="vframe" title="作品在线浏览" allow="fullscreen; autoplay; xr-spatial-tracking; clipboard-write" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+</div>
+
+<script src="works.js"></script>
+<script>
+(function(){
+  var frame = document.getElementById('vframe');
+  var loading = document.getElementById('vloading');
+  var error = document.getElementById('verror');
+  var titleEl = document.getElementById('vtitle');
+  var hostEl = document.getElementById('vhost');
+  var openEl = document.getElementById('vopen');
+
+  var id = new URLSearchParams(location.search).get('w');
+  var works = window.WORKS || [];
+  var work = works.filter(function(w){ return w.id === id; })[0];
+
+  if(!work){
+    titleEl.innerHTML = '作品索引<small>未找到该条目</small>';
+    loading.style.display = 'none';
+    error.style.display = 'grid';
+    error.querySelector('b').textContent = '没有找到这个作品';
+    return;
+  }
+
+  document.title = work.title + ' · 在线浏览';
+  titleEl.innerHTML = '';
+  titleEl.appendChild(document.createTextNode(work.title));
+  var small = document.createElement('small');
+  try { small.textContent = new URL(work.url).hostname; } catch(e){ small.textContent = ''; }
+  titleEl.appendChild(small);
+  openEl.href = work.url;
+
+  var settled = false;
+  var timer = setTimeout(function(){
+    if(settled) return;
+    loading.style.display = 'none';
+    error.style.display = 'grid';
+    error.querySelector('b').textContent = '加载超时或无法内嵌';
+  }, 12000);
+
+  frame.addEventListener('load', function(){
+    settled = true;
+    clearTimeout(timer);
+    loading.style.display = 'none';
+  });
+
+  frame.src = work.url;
+})();
+</script>
+</body>
+</html>
