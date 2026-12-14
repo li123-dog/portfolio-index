@@ -297,6 +297,26 @@ body.viewer{height:100vh;overflow:hidden;display:flex;flex-direction:column;back
 }
 .verror b{color:var(--txt);font-family:var(--serif);font-size:19px;display:block;margin-bottom:10px}
 
+.vtoast{
+  position:absolute;left:50%;bottom:20px;z-index:4;
+  transform:translate(-50%,14px);
+  display:flex;align-items:center;gap:12px;
+  max-width:calc(100% - 32px);
+  padding:10px 14px;border-radius:10px;
+  background:rgba(18,26,34,.95);border:1px solid var(--line-hi);
+  color:var(--txt-dim);font-size:12.5px;line-height:1.5;
+  box-shadow:0 14px 34px rgba(0,0,0,.55);
+  opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;
+}
+.vtoast.on{opacity:1;transform:translate(-50%,0);pointer-events:auto}
+.vtoast button{
+  flex:none;font-family:var(--sans);font-size:12px;cursor:pointer;
+  padding:5px 11px;border-radius:6px;
+  background:rgba(255,122,69,.16);border:1px solid rgba(255,122,69,.45);color:#ffcbb4;
+  transition:.2s;
+}
+.vtoast button:hover{background:rgba(255,122,69,.3);color:#fff}
+
 @media (max-width:640px){
   .hero{padding:56px 20px 32px}
   .filters,.grid,.note,.footer{padding-left:20px;padding-right:20px}

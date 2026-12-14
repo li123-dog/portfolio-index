@@ -30,6 +30,10 @@
       请点右上角「原站打开」，或 <a href="index.html" style="color:#ffb391">返回索引</a>。
     </div>
   </div>
+  <div class="vtoast" id="vtoast">
+    加载较慢，或对方站点不允许内嵌 &nbsp;·&nbsp; 可点右上角「原站打开」
+    <button type="button" id="vtoast-x">知道了</button>
+  </div>
   <iframe id="vframe" title="作品在线浏览" allow="fullscreen; autoplay; xr-spatial-tracking; clipboard-write" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
 </div>
 
@@ -64,12 +68,17 @@
   openEl.href = work.url;
 
   var settled = false;
+  var toast = document.getElementById('vtoast');
   var timer = setTimeout(function(){
     if(settled) return;
     loading.style.display = 'none';
-    error.style.display = 'grid';
-    error.querySelector('b').textContent = '加载超时或无法内嵌';
+    toast.classList.add('on');
   }, 12000);
+
+  var toastX = document.getElementById('vtoast-x');
+  if(toastX){
+    toastX.addEventListener('click', function(){ toast.classList.remove('on'); });
+  }
 
   frame.addEventListener('load', function(){
     settled = true;
