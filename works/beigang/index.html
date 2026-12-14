@@ -1,0 +1,717 @@
+<!DOCTYPE html>
+<html data-page-node-id="dHZki2kqPv4GdINHda8eFc" lang="zh-CN">
+<head data-page-node-id="JY4HpgjSAu3VnKPKQuTPG1">
+<meta data-page-node-id="S1E3XvBYhDUWaJBdK1u0BW" charset="UTF-8">
+<meta data-page-node-id="OsgfJsypk2ukJjift5dpOE" content="width=device-width, initial-scale=1.0" name="viewport">
+<title data-page-node-id="x4VyVgfh0pCkCigQiEUBTQ" data-pnid-children="VjLihDJmyUR1tiMiXd40fI">北港岛 · 海口东海岸的生态海岛慢生活</title>
+<style data-page-node-id="ivtNVYuEkDrHrIcOfG4kcr" data-pnid-children="HOMemIMIhjCTFHl8Mfh1Lz">
+  :root {
+    --ocean-900: #083344;
+    --ocean-800: #164e63;
+    --ocean-700: #155e75;
+    --ocean-600: #0e7490;
+    --ocean-500: #0891b2;
+    --ocean-400: #06b6d4;
+    --ocean-300: #67e8f9;
+    --ocean-200: #a5f3fc;
+    --ocean-100: #cffafe;
+    --ocean-50:  #ecfeff;
+    --sand-500: #f59e0b;
+    --sand-400: #fbbf24;
+    --sand-200: #fde68a;
+    --sand-100: #fef3c7;
+    --coral-600: #ea580c;
+    --coral-500: #f97316;
+    --coral-100: #ffedd5;
+    --ink-900: #0f172a;
+    --ink-700: #1e293b;
+    --ink-500: #475569;
+    --ink-400: #64748b;
+    --bg: #f6fbfd;
+    --card: #ffffff;
+    --radius: 18px;
+    --shadow: 0 10px 30px rgba(8, 51, 68, 0.08);
+    --shadow-sm: 0 4px 14px rgba(8, 51, 68, 0.06);
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Segoe UI", sans-serif;
+    color: var(--ink-700);
+    background: var(--bg);
+    line-height: 1.7;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  a { color: inherit; text-decoration: none; }
+
+  .wrap { max-width: 1120px; margin: 0 auto; padding: 0 22px; }
+
+  /* ---------- 顶部导航 ---------- */
+  .nav {
+    position: sticky; top: 0; z-index: 50;
+    background: rgba(255,255,255,0.86);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid rgba(8,51,68,0.06);
+  }
+  .nav-inner {
+    max-width: 1120px; margin: 0 auto; padding: 0 22px;
+    height: 64px; display: flex; align-items: center; justify-content: space-between;
+  }
+  .brand { display: flex; align-items: center; gap: 10px; font-weight: 700; font-size: 18px; color: var(--ocean-800); }
+  .brand .logo {
+    width: 34px; height: 34px; border-radius: 10px;
+    background: linear-gradient(135deg, var(--ocean-500), var(--ocean-700));
+    display: flex; align-items: center; justify-content: center; color: #fff;
+  }
+  .nav-links { display: flex; gap: 4px; }
+  .nav-links a {
+    padding: 8px 14px; border-radius: 10px; font-size: 15px; color: var(--ink-500);
+    transition: all .18s ease; font-weight: 500;
+  }
+  .nav-links a:hover { background: var(--ocean-50); color: var(--ocean-700); }
+  .nav-toggle { display: none; background: none; border: none; cursor: pointer; color: var(--ocean-700); }
+
+  /* ---------- Hero ---------- */
+  .hero {
+    position: relative; overflow: hidden;
+    background:
+      radial-gradient(1200px 500px at 85% -10%, rgba(251,191,36,0.20), transparent 60%),
+      radial-gradient(900px 420px at 8% 0%, rgba(6,182,212,0.18), transparent 55%),
+      linear-gradient(160deg, #e6f7fb 0%, #cdeef7 45%, #fef7e8 100%);
+    padding: 78px 0 150px;
+  }
+  .hero-inner { position: relative; z-index: 2; }
+  .badge {
+    display: inline-flex; align-items: center; gap: 8px;
+    background: rgba(255,255,255,0.75); border: 1px solid rgba(8,51,68,0.08);
+    color: var(--ocean-700); padding: 7px 16px; border-radius: 999px;
+    font-size: 13px; font-weight: 600; letter-spacing: .5px;
+  }
+  .hero h1 {
+    font-size: 54px; line-height: 1.16; letter-spacing: 1px;
+    color: var(--ocean-900); margin: 22px 0 16px; font-weight: 800;
+  }
+  .hero h1 .hl {
+    background: linear-gradient(90deg, var(--ocean-600), var(--coral-500));
+    -webkit-background-clip: text; background-clip: text; color: transparent;
+  }
+  .hero .lead {
+    font-size: 19px; color: var(--ink-500); max-width: 620px; margin-bottom: 12px;
+  }
+  .hero .sub { font-size: 15px; color: var(--ink-400); }
+  .hero-actions { margin-top: 30px; display: flex; gap: 14px; flex-wrap: wrap; }
+  .btn {
+    display: inline-flex; align-items: center; gap: 8px;
+    padding: 13px 26px; border-radius: 12px; font-size: 15px; font-weight: 600;
+    transition: all .18s ease; cursor: pointer; border: none;
+  }
+  .btn-primary { background: linear-gradient(135deg, var(--ocean-500), var(--ocean-700)); color: #fff; box-shadow: 0 8px 20px rgba(14,116,144,0.28); }
+  .btn-primary:hover { transform: translateY(-2px); box-shadow: 0 12px 26px rgba(14,116,144,0.34); }
+  .btn-ghost { background: rgba(255,255,255,0.7); color: var(--ocean-700); border: 1px solid rgba(8,51,68,0.1); }
+  .btn-ghost:hover { background: #fff; }
+
+  .hero-stats {
+    margin-top: 46px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; max-width: 860px;
+  }
+  .stat {
+    background: rgba(255,255,255,0.72); border: 1px solid rgba(8,51,68,0.06);
+    border-radius: 16px; padding: 16px 18px; backdrop-filter: blur(6px);
+  }
+  .stat b { display: block; font-size: 26px; color: var(--ocean-700); font-weight: 800; }
+  .stat span { font-size: 13px; color: var(--ink-500); }
+
+  .wave { position: absolute; bottom: -1px; left: 0; width: 100%; line-height: 0; }
+  .wave svg { width: 100%; height: 90px; display: block; }
+
+  /* ---------- 通用区块 ---------- */
+  section { padding: 72px 0; }
+  .section-head { margin-bottom: 40px; }
+  .eyebrow {
+    display: inline-flex; align-items: center; gap: 8px;
+    font-size: 13px; font-weight: 700; letter-spacing: 2px; color: var(--coral-600);
+    text-transform: uppercase;
+  }
+  .eyebrow::before { content: ""; width: 22px; height: 2px; background: var(--coral-500); border-radius: 2px; }
+  h2 { font-size: 32px; color: var(--ocean-900); font-weight: 800; margin-top: 10px; letter-spacing: .5px; }
+  .section-desc { color: var(--ink-500); font-size: 16px; margin-top: 8px; max-width: 680px; }
+
+  /* ---------- 简介 ---------- */
+  .about-grid { display: grid; grid-template-columns: 1.05fr 1fr; gap: 28px; align-items: stretch; }
+  .about-card {
+    background: var(--card); border-radius: var(--radius); padding: 32px;
+    box-shadow: var(--shadow); border: 1px solid rgba(8,51,68,0.05);
+  }
+  .about-card h3 { font-size: 20px; color: var(--ocean-800); margin-bottom: 14px; }
+  .about-card p { color: var(--ink-500); font-size: 15px; }
+  .eco-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; margin-top: 18px; }
+  .eco-item {
+    background: var(--ocean-50); border: 1px solid var(--ocean-100);
+    border-radius: 13px; padding: 14px 16px;
+  }
+  .eco-item b { font-size: 22px; color: var(--ocean-700); font-weight: 800; display: block; }
+  .eco-item span { font-size: 13px; color: var(--ink-500); }
+
+  /* ---------- 历史时间线 ---------- */
+  .timeline { position: relative; padding-left: 0; }
+  .timeline::before {
+    content: ""; position: absolute; left: 50%; top: 6px; bottom: 6px; width: 2px;
+    background: linear-gradient(var(--ocean-300), var(--sand-300));
+    transform: translateX(-50%);
+  }
+  .tl-item { position: relative; width: 50%; padding: 0 40px 34px; }
+  .tl-item:nth-child(odd) { left: 0; text-align: right; }
+  .tl-item:nth-child(even) { left: 50%; }
+  .tl-dot {
+    position: absolute; top: 6px; width: 15px; height: 15px; border-radius: 50%;
+    background: var(--ocean-500); border: 3px solid #fff; box-shadow: 0 0 0 3px var(--ocean-200);
+  }
+  .tl-item:nth-child(odd) .tl-dot { right: -8px; }
+  .tl-item:nth-child(even) .tl-dot { left: -8px; }
+  .tl-year { font-size: 22px; font-weight: 800; color: var(--coral-600); }
+  .tl-card {
+    display: inline-block; text-align: left; background: #fff; border-radius: 14px;
+    padding: 14px 18px; box-shadow: var(--shadow-sm); border: 1px solid rgba(8,51,68,0.05);
+    margin-top: 8px; max-width: 420px;
+  }
+  .tl-card b { display: block; color: var(--ocean-800); font-size: 15px; }
+  .tl-card p { color: var(--ink-500); font-size: 14px; margin-top: 2px; }
+
+  /* ---------- 卡片网格 ---------- */
+  .grid { display: grid; gap: 20px; }
+  .grid-3 { grid-template-columns: repeat(3, 1fr); }
+  .grid-2 { grid-template-columns: repeat(2, 1fr); }
+  .card {
+    background: #fff; border-radius: var(--radius); padding: 26px;
+    box-shadow: var(--shadow-sm); border: 1px solid rgba(8,51,68,0.05);
+    transition: transform .2s ease, box-shadow .2s ease;
+  }
+  .card:hover { transform: translateY(-4px); box-shadow: var(--shadow); }
+  .card .icon {
+    width: 48px; height: 48px; border-radius: 13px; display: flex; align-items: center; justify-content: center;
+    margin-bottom: 16px; color: #fff;
+  }
+  .card h3 { font-size: 18px; color: var(--ocean-900); margin-bottom: 8px; }
+  .card p { font-size: 14px; color: var(--ink-500); }
+  .card .tag {
+    display: inline-block; font-size: 12px; font-weight: 600; padding: 3px 10px;
+    border-radius: 999px; margin-top: 12px;
+  }
+  .tag-ocean { background: var(--ocean-50); color: var(--ocean-700); }
+  .tag-sand { background: var(--sand-100); color: #b45309; }
+  .tag-coral { background: var(--coral-100); color: var(--coral-600); }
+
+  /* ---------- 交通 ---------- */
+  .transport-grid { grid-template-columns: repeat(4, 1fr); }
+  .transport-item { text-align: center; }
+  .transport-item .icon { margin: 0 auto 14px; }
+
+  /* ---------- 路线 ---------- */
+  .route-layout { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; align-items: center; }
+  .route-card {
+    background: #fff; border-radius: var(--radius); padding: 22px 24px;
+    box-shadow: var(--shadow-sm); border-left: 4px solid var(--ocean-400); margin-bottom: 16px;
+  }
+  .route-card .rc-head { display: flex; align-items: center; gap: 12px; margin-bottom: 8px; }
+  .route-card .rc-num {
+    width: 30px; height: 30px; border-radius: 9px; flex-shrink: 0;
+    background: var(--ocean-600); color: #fff; font-weight: 800; display: flex; align-items: center; justify-content: center;
+  }
+  .route-card h3 { font-size: 17px; color: var(--ocean-900); }
+  .route-card .rc-meta { font-size: 13px; color: var(--coral-600); font-weight: 600; }
+  .route-card ul { list-style: none; margin-top: 8px; }
+  .route-card ul li { font-size: 14px; color: var(--ink-500); padding: 4px 0 4px 20px; position: relative; }
+  .route-card ul li::before { content: ""; position: absolute; left: 4px; top: 12px; width: 6px; height: 6px; border-radius: 50%; background: var(--sand-400); }
+
+  .flow { background: #fff; border-radius: var(--radius); box-shadow: var(--shadow); padding: 30px; border: 1px solid rgba(8,51,68,0.05); }
+  .flow h3 { text-align: center; color: var(--ocean-800); margin-bottom: 22px; font-size: 18px; }
+
+  /* ---------- 文创 ---------- */
+  .ip-banner {
+    background: linear-gradient(135deg, var(--ocean-700), var(--ocean-500));
+    border-radius: 22px; padding: 44px; color: #fff; position: relative; overflow: hidden;
+  }
+  .ip-banner::after {
+    content: ""; position: absolute; right: -60px; top: -60px; width: 240px; height: 240px;
+    border-radius: 50%; background: rgba(255,255,255,0.08);
+  }
+  .ip-banner h3 { font-size: 26px; font-weight: 800; margin-bottom: 12px; }
+  .ip-banner p { color: rgba(255,255,255,0.88); max-width: 560px; font-size: 15px; }
+  .ip-tags { margin-top: 20px; display: flex; flex-wrap: wrap; gap: 10px; }
+  .ip-tags span { background: rgba(255,255,255,0.16); padding: 7px 14px; border-radius: 999px; font-size: 13px; font-weight: 600; }
+
+  /* ---------- 页脚 ---------- */
+  footer { background: var(--ocean-900); color: #cbd5e1; padding: 52px 0 34px; }
+  footer .f-grid { display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 32px; }
+  footer h4 { color: #fff; font-size: 15px; margin-bottom: 14px; }
+  footer p, footer li { font-size: 13.5px; color: #94a3b8; line-height: 1.9; }
+  footer ul { list-style: none; }
+  footer .f-brand { font-size: 20px; font-weight: 800; color: #fff; margin-bottom: 12px; }
+  .f-note { margin-top: 30px; padding-top: 20px; border-top: 1px solid rgba(255,255,255,0.1); font-size: 12.5px; color: #64748b; text-align: center; }
+
+  /* ---------- 响应式 ---------- */
+  @media (max-width: 860px) {
+    .hero h1 { font-size: 38px; }
+    .hero-stats { grid-template-columns: repeat(2, 1fr); }
+    .about-grid, .route-layout { grid-template-columns: 1fr; }
+    .grid-3, .grid-2, .transport-grid { grid-template-columns: 1fr 1fr; }
+    .timeline::before { left: 12px; }
+    .tl-item { width: 100%; left: 0 !important; text-align: left !important; padding: 0 0 30px 40px; }
+    .tl-item .tl-dot { left: 4px !important; right: auto !important; }
+    .nav-links { display: none; }
+    .nav-links.open { display: flex; flex-direction: column; position: absolute; top: 64px; left: 0; right: 0; background: #fff; padding: 12px 22px; border-bottom: 1px solid rgba(8,51,68,0.06); box-shadow: var(--shadow); }
+    .nav-toggle { display: block; }
+    footer .f-grid { grid-template-columns: 1fr; }
+  }
+  @media (max-width: 520px) {
+    .grid-3, .grid-2, .transport-grid { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body data-page-node-id="DJRd30BwheHOGCsOAS89mq">
+
+<!--pnid:btY4sRbktChWHER3YqFasO--><!-- 导航 -->
+<nav data-page-node-id="TQdvlkSW6XwwwWBWj82eyQ" class="nav">
+  <div data-page-node-id="Nu0fzLSeUL7Sly3yAQtuWY" class="nav-inner">
+    <a data-page-node-id="x98RsNDZ8ikx7westGdMw7" class="brand" href="#top">
+      <span data-page-node-id="dRULQMGEAwDxnSHyyAqTPA" class="logo">
+        <svg data-page-node-id="lsiBBViYBwZoayduIU5owl" fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="18"><path data-page-node-id="VOdcJuwzvUXYj7AHTExMnr" d="M12 2c3 2 5 5 5 9a5 5 0 0 1-10 0c0-4 2-7 5-9z"/><path data-page-node-id="Lc91BtDftjI3VBhscmvYq7" d="M8 14c-2 2-3 4-3 6a2 2 0 0 0 4 0"/></svg>
+      </span><!--pnid:tsGwquJDVEPjuqgTfL0KdK-->
+      北港岛 · 生态海岛慢生活
+    </a>
+    <div data-page-node-id="rKdGP7Y43KhZpYZVOfrCs2" class="nav-links" id="navLinks">
+      <a data-page-node-id="yFQADhCkO9fXQc2LQoBWkZ" href="#about"><!--pnid:cePrWSKOCu8QAgCyRE1E1c-->关于</a>
+      <a data-page-node-id="cWuBm0IPTkyDytpfZtftql" href="#history"><!--pnid:BdeHN7M3GNEROtHqDD7VG9-->历史</a>
+      <a data-page-node-id="HHTV6WdJesp3NdtgB9Kt61" href="#food"><!--pnid:ySfY8Bk20ipcrjz5lSOywA-->餐饮</a>
+      <a data-page-node-id="LA1l4JrHpFN33yj2N6rsF0" href="#activity"><!--pnid:CRbtwXETwNuvCtm2cFgdDg-->活动</a>
+      <a data-page-node-id="9wAUl2HaY2KRdEG1IkDPQ4" href="#transport"><!--pnid:9vMBlHSdy6jPtepBmK6ngK-->交通</a>
+      <a data-page-node-id="kwM89W6d0uc0Xq9JGW5M4F" href="#route"><!--pnid:6dQ2xzbbuvg6myrYK9ZFbf-->路线</a>
+      <a data-page-node-id="CamR5rF0uO7zBn2ypmZ82N" href="#stay"><!--pnid:rVb2iwDnP3Ie5KUCpQDDG5-->住宿</a>
+      <a data-page-node-id="J7MyQQxlOXxbHZilCpOJzb" href="#ip"><!--pnid:EMAyPv1nXtvcrnzk0FJbxk-->文创</a>
+    </div>
+    <button data-page-node-id="tte7re2zlFLsuZDeipgjbG" aria-label="菜单" class="nav-toggle" onclick="document.getElementById('navLinks').classList.toggle('open')">
+      <svg data-page-node-id="GLvQxUup7qWUv8DV0Z6A4i" fill="none" height="26" stroke="currentColor" stroke-linecap="round" stroke-width="2" viewBox="0 0 24 24" width="26"><path data-page-node-id="fxmOaYEtLQidDqO5wL0Xq7" d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+  </div>
+</nav>
+
+<!--pnid:NEIVeioIc1ubCrsBkyPLqg--><!-- Hero -->
+<header data-page-node-id="QSRVDzcvgtkhfz0KdEMeds" class="hero" id="top">
+  <div data-page-node-id="yWreJw04WwU5iiOgql9dbZ" class="wrap hero-inner">
+    <span data-page-node-id="X4ffvOez9vRgKOU83k9xTQ" class="badge">
+      <svg data-page-node-id="AgPoIrSrSi1ag8QouNDg6E" fill="none" height="15" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="15"><path data-page-node-id="rCBRLzYAyN64s63sQWLftJ" d="M12 2c3 2 5 5 5 9a5 5 0 0 1-10 0c0-4 2-7 5-9z"/></svg><!--pnid:LxJFtTyIH9TF9QaXYX4r0R-->
+      海南省四椰级乡村旅游点
+    </span>
+    <h1 data-page-node-id="yAQW37AHcTutwCw8yErLaj"><!--pnid:Pn1WFkfY4RsNKoDfMNVE8e-->昔日小渔村<br data-page-node-id="39Crw3GetNQHBwhsEs19YG"><span data-page-node-id="7VvlNBhVWm8RqFvi0f7ytT" class="hl"><!--pnid:96ANuGw8OHr3U5iiEWvblY-->今朝打卡地</span></h1>
+    <p data-page-node-id="nm2Zn5q7Wxvoim49jhpSWq" class="lead"><!--pnid:zTIUbgZ5vxEJbHFcUvJLpd-->海口东海岸的生态海岛，红树林与赶海滩涂环抱，渔家文化与鲸北北 IP 交织 —— 一处适合亲子、研学与慢度假的海岛目的地。</p>
+    <p data-page-node-id="EhCRA7q4gYROKXJ63O1GJs" class="sub"><!--pnid:NymH0bzA1zbxRpGyAc5L5s-->环岛旅游公路 10 个和美乡村旅游点之一 · 国家环境公共关系示范案例 · 昆明—蒙特利尔全球生物多样性框架 OECMs 中国潜力案例</p>
+    <div data-page-node-id="0ikcQKBeBQWW3Lu8xTk84e" class="hero-actions">
+      <a data-page-node-id="zpaJVHtRqxHqMP2UuBXETI" class="btn btn-primary" href="#route"><!--pnid:Wr2ZdtQoJt96WeKHr5v661-->规划你的路线</a>
+      <a data-page-node-id="2glhGTP3k5B28G73B6MJKE" class="btn btn-ghost" href="#history"><!--pnid:N8xgOASXKzBwiOEoM6x6KE-->先读一段岛史</a>
+    </div>
+    <div data-page-node-id="AenPdlTyRHQtfKELqTXydz" class="hero-stats">
+      <div data-page-node-id="enIXYMsN03JhGX1zuBCdL0" class="stat"><b data-page-node-id="X5jenxpM5xrE9ZTkuo3CkP"><!--pnid:GrkD0mKwvaKQlbL98BV5V2-->975 亩</b><span data-page-node-id="w6cGAsOydDdBbMT8sZNL09"><!--pnid:9tcGKTxwsr55wZYBri4xdU-->红树林湿地</span></div>
+      <div data-page-node-id="ewDNoWNqfHKa9rUSVaI6DN" class="stat"><b data-page-node-id="YzHRreIWmBeaGyJE4g6a0F"><!--pnid:XhQt4j0vNngsO7PBvWWC3H-->72 种</b><span data-page-node-id="YpfKVHa4iMEWszFNX2rIpc"><!--pnid:mss53H5mpD3wgxxqnEpdQi-->记录鸟类</span></div>
+      <div data-page-node-id="Tkrd1TipzR14zfZXvyf7dK" class="stat"><b data-page-node-id="UNdbgHqVou03JdrjAnrT1c"><!--pnid:H5Cw3k76mnQibLImXwRV72-->5 家</b><span data-page-node-id="9LnAhom1YDBiWN1Vr82lE9"><!--pnid:w9Zhf0K6izjK8Ml5j9BMH3-->渔家民宿</span></div>
+      <div data-page-node-id="dexXgFoKmvNh1mX7YZOQmd" class="stat"><b data-page-node-id="b5iT44L5cFnKchmd8kMf6b"><!--pnid:dHtalVDZVOF5qzFSVInSUb-->70万+</b><span data-page-node-id="4wApipUdcTpttexHQNriod"><!--pnid:wP8S9BGrl9AZJ7Mjzzu8jh-->年集体收益</span></div>
+    </div>
+  </div>
+  <div data-page-node-id="Dl8LPYw26NdQvCzJpMJ2qP" class="wave">
+    <svg data-page-node-id="3wVkBaMZLaQmULJgaZYgba" preserveAspectRatio="none" viewBox="0 0 1440 90"><path data-page-node-id="fAwwwR1RAFQdZ7Wavq328p" d="M0,48 C240,90 480,10 720,40 C960,70 1200,20 1440,50 L1440,90 L0,90 Z" fill="#f6fbfd"/></svg>
+  </div>
+</header>
+
+<!--pnid:tMvn4X8g1BsgiSQuz0qctQ--><!-- 关于 -->
+<section data-page-node-id="mZGtN1C64rP86ob7qv2cxe" id="about">
+  <div data-page-node-id="q0MpnJoakd3cXdabLSOiz3" class="wrap">
+    <div data-page-node-id="uyuVrkkuWoMe2klEIidU6x" class="section-head">
+      <span data-page-node-id="ykYKpt5CVbkLaUC040JEzQ" class="eyebrow"><!--pnid:KrmoKIE3uG3DuYfqHYOvnC-->About</span>
+      <h2 data-page-node-id="IPZSBJ6IK802NX35YdQxvO"><!--pnid:c1JOO1BwSSVonNBjd65J1Y-->一座被生态唤醒的海岛</h2>
+      <p data-page-node-id="ekQ9wxCRXuo1n5NIDkFByw" class="section-desc"><!--pnid:KYlI25ORzT1ZdvLLdDItFi-->北港岛位于海口市美兰区演丰镇，是海文大桥进入海口的第一站。世代靠海吃海的小渔村，如今走出了一条「生态亲海」的转型之路。</p>
+    </div>
+    <div data-page-node-id="G7Z5RNrT3c8elliBRVEQTA" class="about-grid">
+      <div data-page-node-id="2u4sQs7exj86DgX4BzMNGV" class="about-card">
+        <h3 data-page-node-id="E2WKBbJffBTZajltLkVqFs"><!--pnid:Ys2aX61FOYcs9jpgxkBPDp-->从「靠海吃海」到「亲海爱海」</h3>
+        <p data-page-node-id="Mh2RZTD5CDdOTvXGvz4ppA"><!--pnid:BFDtAz0XzqAtYkFRUU0vGq-->过去的北港岛是一座以捕捞为生的传统渔村。随着生态保护与乡村振兴政策落地，村民从「向海要鱼」转向「向海要体验」—— 赶海、观鸟、研学、渔家民宿，让游客与大海重新相遇，也让渔村重新有了生机。</p>
+        <p data-page-node-id="GQvyMgKDok11NMLGKGIYRo" style="margin-top:12px"><!--pnid:0W3h09YfvsWmbjq0OX7PCI-->这里是<b data-page-node-id="FMkI8dhBqtotZE1mVoLlZV"><!--pnid:amSi4KHAv4nkMW3rA9P2Ux-->「生态亲海·文明渔村」</b><!--pnid:1ic5VQOsvklhM6UCj8may3-->的全国示范样本：退潮时绵延 1–2 公里的滩涂，是孩子与大人共同的「天然课堂」；村口的红树林与越冬候鸟，构成一幅会呼吸的海岛画卷。</p>
+      </div>
+      <div data-page-node-id="8csV6J6icUDaTFlw3tA3Ix" class="about-card">
+        <h3 data-page-node-id="0Fd0IxejGcEugTrizIWR7u"><!--pnid:3HeUXzcgtL6sJERHM0xtKO-->生态家底</h3>
+        <p data-page-node-id="LrWP5iFihU1DH0KIw0f4Ul"><!--pnid:0uVtsbZtXFrTNsn9bYtp1y-->北港岛最珍贵的，是它丰厚的自然资本。</p>
+        <div data-page-node-id="0e0kBeEImecMq6lxqsnSxN" class="eco-grid">
+          <div data-page-node-id="qCa3VuJysjoekonweFpLVO" class="eco-item"><b data-page-node-id="Ee9Riixed8yGNipvssxyKO"><!--pnid:fhxWf9ou6QXKagNjKlAi2w-->72 种</b><span data-page-node-id="O1zg0R78xcRVvdsHASiEXW"><!--pnid:f1s00hxpRTS0gckbQYSnOJ-->鸟类（较去年新增 27 种）</span></div>
+          <div data-page-node-id="Zhw4qMATd7Strwq1MKoV6J" class="eco-item"><b data-page-node-id="cAArduPtH1rnrJbWh3aVG5"><!--pnid:H7edGI3adigedAvxUqzuRr-->54 种</b><span data-page-node-id="vA9RwmpWtztXGpOfGmOndz"><!--pnid:H4b4dfFmrulDdgbr5xRtxr-->大型底栖贝类</span></div>
+          <div data-page-node-id="y2VjskYjB9E3gbry27hdLT" class="eco-item"><b data-page-node-id="YJFj7v9I2DIOQqjJm3qyPk"><!--pnid:FgAx3rTC0IyOt0CfwQMWWN-->47 种</b><span data-page-node-id="Gw7g10pWNBtxAvZB5YYrPT"><!--pnid:YwACWjoOKcO22mwkeK3mkm-->短尾蟹类</span></div>
+          <div data-page-node-id="bvRwKBKW8ebhq4qSH1YVFI" class="eco-item"><b data-page-node-id="sVJ8VC7LJBtJJyeUhZEIra"><!--pnid:prFtayye97oSn2CbkDGbU4-->3 种</b><span data-page-node-id="4zjnuEqg3bXmK52eyglohZ"><!--pnid:fp3b7yuRZ9E2TR0wOYmOvN-->海草（含 IUCN 易危种）</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!--pnid:kBX3PVIfdJmjah3cPgBGJ8--><!-- 历史 -->
+<section data-page-node-id="hLuP4HzZWMa79Xw73cCDhz" id="history" style="background:#fff">
+  <div data-page-node-id="AuvWfvhT9icXLvjl9H8N5w" class="wrap">
+    <div data-page-node-id="UKdH4dNBJX8W3vpaqHctXL" class="section-head">
+      <span data-page-node-id="VybqFA96KMdxh4unLfM8fz" class="eyebrow"><!--pnid:RCfVIGCkWWeUqyxvy7vbQB-->History</span>
+      <h2 data-page-node-id="GbTIP4BsKZcgGfUoKVNwYg"><!--pnid:AgIAdIPZ0Bg5N7qu2AcZ4t-->四百年的海岛记忆</h2>
+      <p data-page-node-id="cHzI4U606UTvUOqmbqXR7f" class="section-desc"><!--pnid:3Dj7RufAsgCxS1VFNRw4mE-->从一场大地震中的幸存，到非遗传承与文旅新生 —— 北港岛的历史，是海南渔村变迁的一个缩影。</p>
+    </div>
+    <div data-page-node-id="7xGQfZDbpeETOBEPDnA85F" class="timeline">
+      <div data-page-node-id="yQyHkCEzScBCL6iARnwR6A" class="tl-item">
+        <span data-page-node-id="GedjCSUydklotPNwUPiSfH" class="tl-dot"></span>
+        <div data-page-node-id="hdpCTWRYUNx6V3fkzU3Ts4" class="tl-year"><!--pnid:Kk3s1hYSyTttYu6cfLK2cQ-->1605</div>
+        <div data-page-node-id="IRbTN73O0JYQ2WWyizDf5F" class="tl-card"><b data-page-node-id="RoZzwp5biaxIuSIxFGhTcg"><!--pnid:etAu3k5Cy4vVwVhn83qV08-->琼北大地震</b><p data-page-node-id="iMQCJKHRZKEz09EXQhG6pr"><!--pnid:EtdggRfIaZQ8AED2TqQyrP-->明万历三十三年，北洋港（东寨港）一带陷落 72 个村庄，北港岛奇迹般幸存下来。</p></div>
+      </div>
+      <div data-page-node-id="U51elztA4i6klttWVkxgAd" class="tl-item">
+        <span data-page-node-id="6WGEW82kGoTz1Nofon7v5f" class="tl-dot"></span>
+        <div data-page-node-id="k63FEAmDidiyvsVQm7rl0X" class="tl-year"><!--pnid:H8Pmr6t5dxmWzAmvokwwPM-->1960s 前</div>
+        <div data-page-node-id="aE7B5Dnlzv74LuHgknElvC" class="tl-card"><b data-page-node-id="dCuxyO0nLLV1t8h9aJELNB"><!--pnid:jLEhj6I63Z3LYfTJf9R2O3-->传统渔村</b><p data-page-node-id="s2jTwRLibAkxCFSUSBVhFU"><!--pnid:319byKIgK3Fb84B3CZGU4g-->世代以捕鱼为生，村民掌握精湛的织网技艺，渔家文化代代相传。</p></div>
+      </div>
+      <div data-page-node-id="Pddiof93w8biBEVtw8yU81" class="tl-item">
+        <span data-page-node-id="fDBgFix19iaSHIKIX10yXP" class="tl-dot"></span>
+        <div data-page-node-id="tr3U9gXTHisGRsGZAs0Sbi" class="tl-year"><!--pnid:luQlvSn8xZnlQatNxasgtm-->2017</div>
+        <div data-page-node-id="E8tP2nKjraG3qJlqAHXKls" class="tl-card"><b data-page-node-id="OzR4fnMI4U4d7s7vdjr7le"><!--pnid:S2sqgbSGlnzfUKA76KuFDP-->省级非物质文化遗产</b><p data-page-node-id="a5QVPCX3Ee1TtQispHuasH"><!--pnid:TACyiGJo0Vy4jMcdkG7KBH-->「传统浅海捕捞技艺」获评省级非遗，渔村文化得到官方认可。</p></div>
+      </div>
+      <div data-page-node-id="qrtPJF0Y9ggxelgmOKmwx5" class="tl-item">
+        <span data-page-node-id="WnPokVC94eUbcKPlvgF4UH" class="tl-dot"></span>
+        <div data-page-node-id="TGRVAcaL0BnBnRpiP46uq3" class="tl-year"><!--pnid:jEHSI7rX6nvD6U3wLYsQeL-->2021</div>
+        <div data-page-node-id="hxSShVSp37JTraReytwx6z" class="tl-card"><b data-page-node-id="euMl0HA6wAMqUoa3ZAxZbk"><!--pnid:BnoQc9mNNO7lJXbzKc6xhJ-->海文大桥通车</b><p data-page-node-id="NbAJU3uc2UJAU8lSf57e8y"><!--pnid:SGwIWANIeP9mUNpyGNkUxx-->北港岛互通工程建成，打破长期以来的交通瓶颈，海岛与城市快速连通。</p></div>
+      </div>
+      <div data-page-node-id="McxYX8hQGq4ZUW3VbIe8jN" class="tl-item">
+        <span data-page-node-id="JqZ7XfiMBlPRoONcbhvz5L" class="tl-dot"></span>
+        <div data-page-node-id="4DozzbjUXeUSgu1DhoB0VT" class="tl-year"><!--pnid:M5UpS9pUCGES9mGO7Prx8D-->2022</div>
+        <div data-page-node-id="hfs7tu27n0hsShGAHQlpUp" class="tl-card"><b data-page-node-id="kSN7f2TvDpiVoXr5uRPgQ0"><!--pnid:mvo0wae0zkZ88kzWlZNjMe-->基础设施升级</b><p data-page-node-id="d4tNACz2BbI9mG5SNSCEMH"><!--pnid:j0DmWIzedGf0UE5Vvw5RT8-->中央专项彩票公益金支持，游客中心、停车场、道路硬化等设施逐步落成。</p></div>
+      </div>
+      <div data-page-node-id="xQnQTf3AP6FFs2Vj63ry4j" class="tl-item">
+        <span data-page-node-id="uNDn2hU7pFm2bJv4st41Rx" class="tl-dot"></span>
+        <div data-page-node-id="2GwmhviCbML1ZoERcG580j" class="tl-year"><!--pnid:RjRyCh1MwHSbf0k5RTQ5H5-->2023</div>
+        <div data-page-node-id="YDfZPpAZjZNI9TWqLxMILI" class="tl-card"><b data-page-node-id="nMDLqvIBJrHE8AkKgXdCZ1"><!--pnid:pN6s85H31x2sSASPw1w8Md-->百个特色旅游村</b><p data-page-node-id="vwXdIv9axDnLXNOLrN7dML"><!--pnid:Yi1vL6vhPrENMhfFCbzs0Q-->入选「海南百个特色旅游村」，年接待游客 5 万+，开展研学活动 100 余次。</p></div>
+      </div>
+      <div data-page-node-id="vYfd7rlY7Xksyp0BDtJAxJ" class="tl-item">
+        <span data-page-node-id="bDVDzUnEJiLvCgEgOYXUmW" class="tl-dot"></span>
+        <div data-page-node-id="p4WXs2inw0dwqLNrksJdEL" class="tl-year"><!--pnid:TCLHof1gbFWpU9QhNm7Aio-->2024</div>
+        <div data-page-node-id="0BzLPGwPD0LYDalOdd6I6x" class="tl-card"><b data-page-node-id="POu223VZDYeuupfDMdNSv3"><!--pnid:V6fF2vR3cLAXcSZJpvRiR8-->文创改造 · 生态亲海</b><p data-page-node-id="oAbssYaCmvt8FmBSt98OM1"><!--pnid:HhS2tAN6sHWocEizYXn7DG-->完成 VI / IP / 导视 / 游客中心等 6 大改造，并获评海南省四椰级乡村旅游点。</p></div>
+      </div>
+      <div data-page-node-id="QVq184PKH6U69xSxqGHgWC" class="tl-item">
+        <span data-page-node-id="CbKV6On7infoIE5yNzO55Z" class="tl-dot"></span>
+        <div data-page-node-id="5cFCOsfcUtZojVqK3JgHHv" class="tl-year"><!--pnid:c1BHx6f1S92V9d1WyuJr2X-->2025</div>
+        <div data-page-node-id="W9AU1A5gxCEV2bgu86yo2F" class="tl-card"><b data-page-node-id="VDgbN5oLtCdNjz8708fzmG"><!--pnid:sMxrLeIxNHrwYnmHws8sAS-->今朝打卡地</b><p data-page-node-id="66FTYbYfo3Qk393ayxMlLL"><!--pnid:w8gPTemPplvWUTMfYZwfqD-->海口日报以「昔日小渔村，今朝打卡地」为题报道北港岛的转型蝶变。</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!--pnid:AiLmLdGHwlShBtXkdDxSbR--><!-- 餐饮 -->
+<section data-page-node-id="o1QnS0F5gGrrXMHwv03w0N" id="food">
+  <div data-page-node-id="WGnkiakoLbIJCnJ7SePZxF" class="wrap">
+    <div data-page-node-id="jD39C3ebqmepaX3LUAj7OV" class="section-head">
+      <span data-page-node-id="8QH56Dxnm6M1bnqm8VG8gn" class="eyebrow"><!--pnid:a6gnQ8S6y8GnY7ZBIghws9-->Food</span>
+      <h2 data-page-node-id="6lpgQbfQAiCcgQBimdFzsw"><!--pnid:rlwiX1HYZjvTBPdeUDFwI1-->渔村里的海味与烟火</h2>
+      <p data-page-node-id="8uDrBSv0TUl8gbeCSrVSNe" class="section-desc"><!--pnid:qAqqMqxxi3eaQiIZWd3L0k-->从主打海鲜的渔文化餐厅，到滩涂边的市集小吃 —— 北港岛的味道，藏在每一口「鲜」里。</p>
+    </div>
+    <div data-page-node-id="licCyqJ5CpYmdpxAFdpi9D" class="grid grid-3">
+      <div data-page-node-id="xuBmS8yMgq9C4tzCjL0W1f" class="card">
+        <div data-page-node-id="FmOaFHL3ftSMYZDU6uUYX4" class="icon" style="background:linear-gradient(135deg,#0891b2,#155e75)">
+          <svg data-page-node-id="4qOfr7hHWL0XlcdqHQ9DGw" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="24"><path data-page-node-id="sDj5ljAy3UlYv1qunWNQAs" d="M4 13a8 8 0 0 0 16 0"/><path data-page-node-id="8oBeMSi5BLxvOvbcFSJV5E" d="M2 13h20"/><path data-page-node-id="csHp6EDhxPn8RUK0PZamGR" d="M12 13v7"/><path data-page-node-id="B1ppWLoZAAem0U3kNTXtIx" d="M8 21h8"/></svg>
+        </div>
+        <h3 data-page-node-id="VOpNlpU0z61gaWnYOmzYft"><!--pnid:WRcpYMTI9uRLWAvgxtqz84-->北港渔村餐厅</h3>
+        <p data-page-node-id="cKnv5i3KNChMODTstHyvB1"><!--pnid:m0le7PW5f5pTzGhcCsgM9o-->渔文化主题餐厅，主打现捞海鲜，是岛上用餐的首选地。凭借稳定客流，月营业额一度达 50 万元。</p>
+        <span data-page-node-id="dyoSOEPb6z3OCgBj6jymxz" class="tag tag-ocean"><!--pnid:kEyoRCM9FQO1UyzYdLe1N4-->海鲜 · 渔文化主题</span>
+      </div>
+      <div data-page-node-id="n3ZYxwtdvkdkqJ6JxC2oBa" class="card">
+        <div data-page-node-id="Hzo5PT36fKXSOoTNqs76Rz" class="icon" style="background:linear-gradient(135deg,#f59e0b,#ea580c)">
+          <svg data-page-node-id="iQJboU2nAHxmBVkXxLxKnx" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="24"><path data-page-node-id="Kc5yDfw5R84jsU8A9EDoFJ" d="M6 4h12l-2 6a4 4 0 0 1-8 0z"/><path data-page-node-id="PQh1ZBDFcffF0mVoNFJRzc" d="M8 12v6M16 12v6M6 20h12"/></svg>
+        </div>
+        <h3 data-page-node-id="JgZ5MpbAZBBYJf4pgA3vp4"><!--pnid:OCpoiwXdNNkcOPuvQOMNZy-->网红水吧 · 咖啡屋</h3>
+        <p data-page-node-id="K9T22tDVZsRY6dCNgZeIk4"><!--pnid:UGqEFEt7lMssD5eSwDaYCB-->返乡青年陈奕潮回岛开起的「网红」水吧，配上海岛书屋与咖啡屋，是年轻游客打卡、歇脚的好去处。</p>
+        <span data-page-node-id="kOOKhV2QIc2moOcaVmIybh" class="tag tag-sand"><!--pnid:NYyObqOQifBTN2nviaS8Tg-->饮品 · 打卡</span>
+      </div>
+      <div data-page-node-id="ilPx64pMD88oGDgpIq0NbC" class="card">
+        <div data-page-node-id="oGKLl2tCqeBxSTAMR0O8VM" class="icon" style="background:linear-gradient(135deg,#ea580c,#f43f5e)">
+          <svg data-page-node-id="496sA2X546i8dadXYJZ1gI" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="24"><path data-page-node-id="VeptGzirnzPTPBVtm5n1FI" d="M3 9h18l-2 9H5z"/><path data-page-node-id="WiyoHBpzvFPycBtGH3fkcq" d="M3 9l2-5h14l2 5"/><path data-page-node-id="jFXVQIAlKt6ebvd5bwsYP2" d="M9 14h6"/></svg>
+        </div>
+        <h3 data-page-node-id="JjxWXLGkcJHrKAX5ZMQzPR"><!--pnid:lICOcJFREG4kaFiWgCxSPF-->市集 · 村民小吃</h3>
+        <p data-page-node-id="K1rCudr427MnHDOxpHOosO"><!--pnid:jfptgjHL0FbK77AhTXr3hw-->特色市集 8 个摊位 + 村民自营摊位，鱼干、椰子水、糖耙、腌粉、蒸饺等海岛风味一应俱全。</p>
+        <span data-page-node-id="O54SUaIolnuhMYwgNgN4Q5" class="tag tag-coral"><!--pnid:qvMefHAWGUmbyKYufPvaFS-->市集 · 小吃</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!--pnid:3BSDvxN8DdNCaArR2uoVK4--><!-- 活动 -->
+<section data-page-node-id="vSnbPrAPgiixqrTazRXRLL" id="activity" style="background:#fff">
+  <div data-page-node-id="QynkGxSIoki7gxyqctkuzl" class="wrap">
+    <div data-page-node-id="3sFIqdW2fxEjiW2BY5rRad" class="section-head">
+      <span data-page-node-id="EOpwbllGrq6Yf24gg4vd9n" class="eyebrow"><!--pnid:sIlZIJJdK3Kx9Oa5WmsL4b-->Experience</span>
+      <h2 data-page-node-id="zE9e82On5NouQtkhffNILE"><!--pnid:AeYTHSpBMOwGrI0m9z5Y5m-->来岛上，玩点不一样的</h2>
+      <p data-page-node-id="jgEpL17wRoUL7S5j6LW0SI" class="section-desc"><!--pnid:83y7qri8TfiViXIoNcmcX3-->北港岛的活动围绕「海」与「生态」展开，适合亲子、研学团队与热爱自然的你。</p>
+    </div>
+    <div data-page-node-id="TRinUF295FKoy9OHt0Kv5c" class="grid grid-3">
+      <div data-page-node-id="qc0djLeRNpcHuFEGYrSy0e" class="card">
+        <div data-page-node-id="MNAjObp5ei4IYJV9nLfvKf" class="icon" style="background:linear-gradient(135deg,#06b6d4,#0891b2)">
+          <svg data-page-node-id="o1FeywshOJdJF3sZwswo6O" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="24"><path data-page-node-id="AaSYmo2SItC67D6GGNQoa9" d="M2 12c0 6 4 8 10 8s10-2 10-8-4-8-10-8-10 2-10 8z"/><path data-page-node-id="COB1RLvj8LsYSMIngcERRt" d="M6 12c0 2 1 3 3 3 1.5 0 2-1 3-2s1.5-2 3-2c2 0 3 1 3 3"/></svg>
+        </div>
+        <h3 data-page-node-id="kCX1heWaaQLQBxOdGARAKe"><!--pnid:DlfU0MpbNC2lxN0Nrh8vHU-->生态赶海</h3>
+        <p data-page-node-id="qfLKRurE5ZM1TWYCBgu1e4"><!--pnid:OElLxX3KsfYYsEqc01vkHe-->退潮时绵延 1–2 公里的滩涂，提着小桶拾贝、捉蟹，由导览员带你认识滩涂生物，是亲子家庭的最爱。</p>
+        <span data-page-node-id="7SDz0stGNEmkBwbBtwEBzB" class="tag tag-ocean"><!--pnid:UJMbCvU4L0j7z9YcDJeK6q-->亲子 · 自然课堂</span>
+      </div>
+      <div data-page-node-id="s2tlaisu435D8qNdyUHC0L" class="card">
+        <div data-page-node-id="MEKfnjymGhmTMwdmb8mkj0" class="icon" style="background:linear-gradient(135deg,#0e7490,#083344)">
+          <svg data-page-node-id="C1uf7geoVOVmfRmAdsfEhD" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="24"><path data-page-node-id="GrXeGIy8RzFGpLsXSlPSm1" d="M12 3v3"/><path data-page-node-id="1RQjCFMM4vAX62sYLEJTIh" d="M12 21v-3"/><path data-page-node-id="AfUJsdRcHueCf6pMYXgu39" d="M3 12h3"/><path data-page-node-id="OjUl8Z2RKacW4hjJuvMKbD" d="M21 12h-3"/><path data-page-node-id="I9kUhi9B9OzkvMnOfExpYt" d="M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8z"/></svg>
+        </div>
+        <h3 data-page-node-id="Sl5BuCvv8LCIv97ZbReKCc"><!--pnid:xCSVzc4SXeZS0ND3i9fRbI-->观鸟 · 研学</h3>
+        <p data-page-node-id="MiNRmkJXhkvljIkpV0FZPE"><!--pnid:Bm5qBs4NxjP3tYjxxCmmmB-->72 种鸟类在此栖息，红树林、海草床与滩涂构成完整湿地生态，海口高校与中小学定期来此开展生态研学。</p>
+        <span data-page-node-id="nvNIzGesiUCa1U5vaaixWG" class="tag tag-ocean"><!--pnid:Zz8CdCL5EcPzLiUKKpZjvD-->生态 · 研学</span>
+      </div>
+      <div data-page-node-id="H5j1AOeBRgTgWbdmWeQtuL" class="card">
+        <div data-page-node-id="RlwutQrgUDegfFUM76OkS0" class="icon" style="background:linear-gradient(135deg,#f59e0b,#f97316)">
+          <svg data-page-node-id="mVUC2e7u6jouvbGO4v5N0Y" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="24"><path data-page-node-id="K5F4xk1hydsOI16zELHQjQ" d="M3 4h18"/><path data-page-node-id="ADIj1FS92S5P7Q5lKuoOb4" d="M3 12h18"/><path data-page-node-id="TqvvVWzQ9U5Dt6F21oZ6kz" d="M3 20h18"/><path data-page-node-id="N9sirqSHVEf4C6Z1Cg23Iu" d="M7 4v8M12 12v8M17 4v16"/></svg>
+        </div>
+        <h3 data-page-node-id="owW8ZxQACzioIdv9wsfygj"><!--pnid:eT1POz2QxJNGNAOYKHjAbA-->织网手作</h3>
+        <p data-page-node-id="LLqVhiCIQVjINlowMRd1hx"><!--pnid:WG0tXl00TJTVctNi7HJ3ji-->跟着渔村手艺人学织网，20 分钟就能做出一只渔网手机袋。非遗技艺「活态传承」，把海岛记忆带回家。</p>
+        <span data-page-node-id="78gtVkwoIfZzjOXP1wm93Z" class="tag tag-sand"><!--pnid:r67KwO5JpvntzG7SkBcTTQ-->非遗 · 手作</span>
+      </div>
+      <div data-page-node-id="3bTvkWQoAXktpCRPd2sQX6" class="card">
+        <div data-page-node-id="iQoRkDNVdLbMoZaycSiyRC" class="icon" style="background:linear-gradient(135deg,#0891b2,#0e7490)">
+          <svg data-page-node-id="Ngs7GbOiohR5UnYVnBZ3pr" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="24"><circle data-page-node-id="AS6ObxFRYbIVDExb6bLkRs" cx="12" cy="8" r="4"/><path data-page-node-id="qVXhJQdLztAmM0b4ZcIeHf" d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg>
+        </div>
+        <h3 data-page-node-id="lPnkqCu1TAylvmDAaOGwyq"><!--pnid:Rtef7n1fR7ZKExBlbkFIxf-->企业团建</h3>
+        <p data-page-node-id="GYdnCQ0dN7fqUWtKH5YtzN"><!--pnid:Ygvi6xd1k5rHi84vPVr1J7-->北港青创旅游文化有限公司承接企业团建、生态赶海、亲子观鸟等活动，为团队定制海岛主题体验。</p>
+        <span data-page-node-id="Ec4ooXlFwEL92q5EukEcU1" class="tag tag-ocean"><!--pnid:n7I2dviqWIROYSFibLVsXP-->团建 · 定制</span>
+      </div>
+      <div data-page-node-id="vqHY5JAOG2MsuBMcVMQAdi" class="card">
+        <div data-page-node-id="tQDmRzc21Y2Nm7Pcdfu7eM" class="icon" style="background:linear-gradient(135deg,#ea580c,#f43f5e)">
+          <svg data-page-node-id="4ZhYiMVpqXTf5loU6rjz2G" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="24"><rect data-page-node-id="APObu191lstqyaPNs3dHDv" height="13" rx="2" width="18" x="3" y="8"/><path data-page-node-id="EwS7LUhOwFhvL480EUrjRL" d="M8 8V6a4 4 0 0 1 8 0v2"/><path data-page-node-id="dBQVJYlzUzSoWqhtcqrAjA" d="M3 13h18"/></svg>
+        </div>
+        <h3 data-page-node-id="YXJfRiqLoz1D9xOBM4trDW"><!--pnid:KgJQ2XjEpcLPzKq7mSotiC-->文创购物</h3>
+        <p data-page-node-id="L1Osvov9z7mulPdncdlUxa"><!--pnid:549dGly9t8yjrbS6VOSQEn-->鲸北北 IP 周边 —— 冰箱贴、钥匙扣、玩偶、T 恤、丝巾、帽子、防晒袖套、包包，把海岛文创带回家。</p>
+        <span data-page-node-id="hfSVx5bL345nRupw8udgmx" class="tag tag-coral"><!--pnid:PNsVl2lErEifVLu7yuAJ3e-->文创 · 伴手礼</span>
+      </div>
+      <div data-page-node-id="Ln78Zo6iu2eT2jXqc1gk7u" class="card">
+        <div data-page-node-id="CNsWsCUyCE8XXKMEmfbN9n" class="icon" style="background:linear-gradient(135deg,#164e63,#155e75)">
+          <svg data-page-node-id="Vhdc1t0zcp3Ae5RGOAIApZ" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="24"><path data-page-node-id="wJH6jXdzjC7KYIL6g7rVPA" d="M3 20h18M6 20V9l6-5 6 5v11"/><path data-page-node-id="p5ZuvndT2Fthtb7V4N0pVD" d="M10 20v-6h4v6"/></svg>
+        </div>
+        <h3 data-page-node-id="wI1qF82olx7SEwMLjrWS9S"><!--pnid:2XrX7VoD9xUByZkX4e0lon-->北港庙文化</h3>
+        <p data-page-node-id="QsZ2CI7fBOFnDmGLGOcnHQ"><!--pnid:xTUIcEZ7XPTHeGFIAfPcMr-->岛上的北港庙供奉项羽，是村史文化的核心节点，也是理解这座海岛精神气质的一扇窗。</p>
+        <span data-page-node-id="BXJcfv8Trdb1NUjqFlNlhv" class="tag tag-ocean"><!--pnid:SiyaYmQvdyPpsXb35sPdYa-->人文 · 村史</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!--pnid:sGuJIk5qcUpk2gdGQsLXRW--><!-- 交通 -->
+<section data-page-node-id="xtss6QYBJpPdBpU24EX7Cn" id="transport">
+  <div data-page-node-id="QaNkjmCfZsMmxjk45NRjdI" class="wrap">
+    <div data-page-node-id="O9g0JlUAo56NnYcVRjletR" class="section-head">
+      <span data-page-node-id="dxxReEmf3W5E2qOkCnQqbp" class="eyebrow"><!--pnid:USzHJmR8KtuHvbnrfiEXFd-->Transport</span>
+      <h2 data-page-node-id="C5QBWKK8b3hv7bZtRIgS6a"><!--pnid:S8Li08ydlE7cqK25OvZ2S1-->怎么来，怎么逛</h2>
+      <p data-page-node-id="j5crezbk9RP71u2YD4I6wn" class="section-desc"><!--pnid:t0K7PWye8JSTYXTCyBL80D-->海文大桥通车后，北港岛出行十分便利，岛上也有完善的接驳与停车设施。</p>
+    </div>
+    <div data-page-node-id="2sKbDUOUjb35m9OiNzMWig" class="grid transport-grid">
+      <div data-page-node-id="ZHU7hSdfKb24p8rQBlD9Ub" class="card transport-item">
+        <div data-page-node-id="7rLKIQLzmGnGTVPUsEfSR5" class="icon" style="background:linear-gradient(135deg,#0891b2,#155e75)">
+          <svg data-page-node-id="e4CVvtPb3jjEniXiYwlVzK" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="24"><path data-page-node-id="6MckEsL8VPXlchohS2KHAN" d="M5 11l1.5-4.5A2 2 0 0 1 8.4 5h7.2a2 2 0 0 1 1.9 1.5L19 11"/><rect data-page-node-id="tjgdcBQ5tdHOZu55v0q6ZP" height="6" rx="2" width="18" x="3" y="11"/><circle data-page-node-id="uEgGpwvNIDCEggVEctS4nT" cx="7.5" cy="17" r="1.5"/><circle data-page-node-id="gSgk8c7Z06OkjguPGbZCXy" cx="16.5" cy="17" r="1.5"/></svg>
+        </div>
+        <h3 data-page-node-id="g44wbQUtZ4h2J1VUjyDje7"><!--pnid:plw1kDlHoxW60rLE8QFfmM-->自驾直达</h3>
+        <p data-page-node-id="NKQk3UHEicn3i10c11hE3s"><!--pnid:AAD3DC990lSZVJshaS5HAH-->海文大桥北港岛互通工程通车，自驾可一路直达海岛。</p>
+      </div>
+      <div data-page-node-id="wOXTSdny2dMpPoYaaTHNwM" class="card transport-item">
+        <div data-page-node-id="ISziBupVP66EOWA0DPmz42" class="icon" style="background:linear-gradient(135deg,#f59e0b,#ea580c)">
+          <svg data-page-node-id="7prUeJwVROgparSGlf2FYb" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="24"><rect data-page-node-id="FI7rXZstnG0SRwJwtOC0zG" height="14" rx="2" width="18" x="3" y="4"/><path data-page-node-id="gzaVZdFpbCGPYHQuKt0tgv" d="M3 10h18"/><path data-page-node-id="hc0tZ2bLtcxaRT136ydbCa" d="M7 4v6"/><path data-page-node-id="whM0pW90HCHP2Vms3YqfRt" d="M17 4v6"/></svg>
+        </div>
+        <h3 data-page-node-id="z8WM33555BVsFdcH59fpGK"><!--pnid:xpB2mScXwuTOtheYWkA7hL-->生态停车场</h3>
+        <p data-page-node-id="9kQyob8s94N5HJxTpubC4L"><!--pnid:GPvZ1s2S8wzKksTs7POAxU-->60 个车位 + 10 个新能源充电桩，为自驾游客提供便利。</p>
+      </div>
+      <div data-page-node-id="AVdkh5LKwIXIEJArgDcIpx" class="card transport-item">
+        <div data-page-node-id="vNTfzxJQD0neaDnFJ67j6m" class="icon" style="background:linear-gradient(135deg,#06b6d4,#0e7490)">
+          <svg data-page-node-id="oviRHisphgafpIlTgQBrMx" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="24"><circle data-page-node-id="vUjTDxjl6IuoGP42mifqEi" cx="7" cy="17" r="3"/><circle data-page-node-id="dlDlB1P7eI9WTeoInAzk2c" cx="17" cy="17" r="3"/><path data-page-node-id="DvurAH7ZQF8JCIkj57iRUk" d="M7 17l2-8h7l2 8"/><path data-page-node-id="bNrV4CHitqKW6v5AyTKc9h" d="M3 17h1M20 17h1"/></svg>
+        </div>
+        <h3 data-page-node-id="NpxWEpzOg8OMHn36X8h12Y"><!--pnid:gfp0dFEoMhje1NjDmZrY52-->观光电瓶车</h3>
+        <p data-page-node-id="xcqpu6p36QZXWTY4Vz8eay"><!--pnid:SaqxWTi3Sl09gkKmZsgEAV-->4 辆观光电瓶车 + 5 辆双人共享单车，慢悠悠逛遍全岛。</p>
+      </div>
+      <div data-page-node-id="FWBuB9TeA8JRFZT6sZflIz" class="card transport-item">
+        <div data-page-node-id="40bCAL7nKaP56YxFLLO4LN" class="icon" style="background:linear-gradient(135deg,#164e63,#083344)">
+          <svg data-page-node-id="D62Onnvj9Y2I2X7eA5WDcw" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="24"><path data-page-node-id="8P2dwLXufkeAeJM7GnfZVQ" d="M12 2l9 5-9 5-9-5 9-5z"/><path data-page-node-id="nv8jmzNPYCwW1YW116Nh2f" d="M3 12l9 5 9-5"/><path data-page-node-id="zKmDp3QRfKzY6a9wkTljqU" d="M3 17l9 5 9-5"/></svg>
+        </div>
+        <h3 data-page-node-id="IuJZHT6sYtxxCPOGdrMFTB"><!--pnid:o5WhfuMBkLQ0mRE2smZDb1-->完善配套</h3>
+        <p data-page-node-id="mBQOcPP679YifOYLYoP2bK"><!--pnid:cJ6tP8jQLbNpXgUregNKFB-->道路硬化近 4 千米、巷道硬化 1.7 万㎡，快递驿站、旅游公厕等一应俱全。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!--pnid:EUaCNOvic41z0saIc5Ghqa--><!-- 路线 -->
+<section data-page-node-id="A3AfMKUaFTBnskZRPyDlDX" id="route" style="background:#fff">
+  <div data-page-node-id="kzT8GakDTnXm6Yguyfg4Hw" class="wrap">
+    <div data-page-node-id="QBFeDR2Sd6L2zkvaexhWKm" class="section-head">
+      <span data-page-node-id="bBTbMHiAowtZf1RAZUNsNt" class="eyebrow"><!--pnid:wTjlZvDvmW8nzFKPDXVpVp-->Routes</span>
+      <h2 data-page-node-id="z5WbITDuSBTQi0WiMghdcU"><!--pnid:qi60jjdoimfHT9YoJhMf7R-->四条主题路线，随你选</h2>
+      <p data-page-node-id="qpWT5i6G8pydW2JxuDUJWw" class="section-desc"><!--pnid:k3rGWIqjyllec0maAyxVlo-->无论是一日亲子游，还是两日深度研学，都能找到适合自己的节奏。</p>
+    </div>
+    <div data-page-node-id="dS1I6iyFIdYbLmo9zdtojQ" class="route-layout">
+      <div data-page-node-id="HdwJOCC8drNomYsnWDW2jh">
+        <div data-page-node-id="WlnLeelfFf0uC6fO6hXFqn" class="route-card">
+          <div data-page-node-id="GJOnZGd2LH6fKxr2lDq3pJ" class="rc-head"><span data-page-node-id="Wa4XIckzchoeWrAkOw5C3O" class="rc-num"><!--pnid:ULg4XqwYGmVQbgDUdRDrs8-->1</span><div data-page-node-id="U6UB7b4aDuEAqWFJk6xRSg"><h3 data-page-node-id="8iHZr3p0Wj6U0uWtS7cHI5"><!--pnid:F7VMR9dlcLjbEMVGgiYjBU-->亲子赶海一日游</h3><span data-page-node-id="xAtUhlGzNfPM01IXDMGyuv" class="rc-meta"><!--pnid:df60hV5EQ7Zd28ZQHQQxD9-->约 6 小时 · 适合亲子家庭</span></div></div>
+          <ul data-page-node-id="JlFM5SJv0WooCJYpfWrHGa">
+            <li data-page-node-id="pY1sm1UWzyGcF42h0JCdZb"><!--pnid:05GLv9uCo1DnDxAAix2iwd-->上午：海文大桥自驾抵达 → 游客中心领取导览图</li>
+            <li data-page-node-id="wFUO6ZnfT5BMfe5PScQNJI"><!--pnid:goUBFZcXHFQ2dkIfhqrlq2-->中午：北港渔村餐厅品尝现捞海鲜</li>
+            <li data-page-node-id="Suyg3eAfUit0HQDpDWBhVZ"><!--pnid:CLbwzDFCi0ygqS9LbrvPtE-->下午：滩涂赶海 + 织网手作（带走一只渔网手机袋）</li>
+            <li data-page-node-id="qseQopFdm5VpZaHM00Bo3D"><!--pnid:7p6egi3cspVNes8rJ1KbKR-->傍晚：市集淘鱼干、椰子水，返程</li>
+          </ul>
+        </div>
+        <div data-page-node-id="woRey2YmRNC1XQAw78s4MT" class="route-card" style="border-left-color:var(--coral-500)">
+          <div data-page-node-id="cLENdg2XAxcC9BortEB36P" class="rc-head"><span data-page-node-id="NZXY1EhvFvBKR6gEUdnygm" class="rc-num" style="background:var(--coral-600)"><!--pnid:PtC016a16ql4Hvl424BnGb-->2</span><div data-page-node-id="HX6e7BhqER6pIxmhv5YoXQ"><h3 data-page-node-id="rVqNxczxIL1c0KGycvsIcB"><!--pnid:TW7RVc49tX15BCQ43sELv9-->生态观鸟半日游</h3><span data-page-node-id="b2LazB8FU66d3aj245lgtF" class="rc-meta"><!--pnid:qMVBzlJUshlxzsyAV2wPFV-->约 3 小时 · 适合自然爱好者</span></div></div>
+          <ul data-page-node-id="oookaQKF2n8f0pHZmZFl0V">
+            <li data-page-node-id="44SFGYWtpq9DrHocHQBWIA"><!--pnid:Q26S60aiTAu0U6Gtxbh3Sl-->清晨：红树林湿地观鸟（最佳时段）</li>
+            <li data-page-node-id="nLrXLcCt1DwstLW4rqKMIU"><!--pnid:3VfcRmRZRR73VcmZRMOfj3-->上午：导览员带队，认识 72 种鸟类中的「常客」</li>
+            <li data-page-node-id="oMBo3vQx6KFM4POuZrd3A7"><!--pnid:jSjKC2wRROnET7hcfp0PJ4-->返程前：北港庙打卡 + 文创商店选购鲸北北周边</li>
+          </ul>
+        </div>
+        <div data-page-node-id="yFMLeRFVu0Oto4HVt7dP4o" class="route-card" style="border-left-color:var(--sand-500)">
+          <div data-page-node-id="huRL9HoHJbA6iS4PD95VCu" class="rc-head"><span data-page-node-id="dZ8TIVJxe91l9kfuyLKI5C" class="rc-num" style="background:var(--sand-500)"><!--pnid:Xir7B5ymx49h6WEX6nRfe4-->3</span><div data-page-node-id="7rZcFC9e5ULvlclGvhc61X"><h3 data-page-node-id="VPY7ff3yajMErGMnHXHjaK"><!--pnid:tNsaSDIIgImfCiZ5wDF3BM-->研学深度两日游</h3><span data-page-node-id="5me5xRQu49CfbH1ZBtRlje" class="rc-meta"><!--pnid:FqxeTNd4m4WL9BQ5uEZoGR-->2 天 1 夜 · 适合研学团队</span></div></div>
+          <ul data-page-node-id="iOzC1QQkwXYnElMNCUccT4">
+            <li data-page-node-id="8X2dt8fhfFvm9vjZDTCvxJ"><!--pnid:sn7Gk8LSWkg5OQiqaK09Eh-->Day 1：生态课堂（红树林+海草床+滩涂）+ 织网非遗课</li>
+            <li data-page-node-id="uSYUsF2zhrhiSauJ7wjRpo"><!--pnid:dp2BacZJzkTKG0jOfLm8x3-->Day 1 晚：入住渔家民宿，体验海岛慢生活</li>
+            <li data-page-node-id="9GsViNPKRfuVpQAbuJMG4K"><!--pnid:3onHqm12GIb4MYCM04pYSe-->Day 2：赶海实践 + 村史文化探访（北港庙）+ 成果分享</li>
+          </ul>
+        </div>
+        <div data-page-node-id="IbtQHcCPw4tjHcPOpo8ofB" class="route-card" style="border-left-color:var(--ocean-600)">
+          <div data-page-node-id="AzmIuJtaSQfC9TIp53Jzql" class="rc-head"><span data-page-node-id="vA0d1vc5OPf2YVT5iHi1dg" class="rc-num"><!--pnid:6LSKP56p7lPOMI63SPqYZK-->4</span><div data-page-node-id="T66ZX9VDS67cjjYja5Pvf2"><h3 data-page-node-id="MvofBjFfTzcSD1bK99RKHL"><!--pnid:TLmjF6ouBPczf5auVzKX0E-->慢生活康养游</h3><span data-page-node-id="KxLkfVd9FJjxBDy9ZR7Wr3" class="rc-meta"><!--pnid:nIjvfG2NSlo6bXZOkiUaGF-->2–3 天 · 适合银发 / 度假人群</span></div></div>
+          <ul data-page-node-id="cMGl2We2dp14mBvQ587DSw">
+            <li data-page-node-id="QoYVtZtu3Spjw7UwSChTUZ"><!--pnid:0YMeFqJHWnsPFeTtObH8ac-->入住禅文化主题民宿，海岛书屋读书、喝咖啡</li>
+            <li data-page-node-id="kTiSS9iS4hRElGP6ptpPh5"><!--pnid:qBc2Ouv0ABhJ9InXRfA0mr-->傍晚赶海散步、观日落，节奏舒缓</li>
+            <li data-page-node-id="24fOX3INFv9QNIfWnLg3NC"><!--pnid:Vep9CT2BJTX36iQwIDL6UJ-->慢节奏串联全岛景点，无打卡压力</li>
+          </ul>
+        </div>
+      </div>
+      <div data-page-node-id="jPrOMHPrbXxUWUdN32RJ1p" class="flow">
+        <h3 data-page-node-id="UJ2T6xMRHz2YezWZX0fCPk"><!--pnid:fqLSnnQzd0O2bTHLoqZ2CD-->全岛动线一览</h3>
+        <svg data-page-node-id="aTMERvVqfSUwG3ZBvclaCy" viewBox="0 0 420 360" width="100%" style="max-width:420px; margin:0 auto; display:block">
+          <defs data-page-node-id="5rFlt7cXkTzatuvboSZad2">
+            <marker data-page-node-id="oSyFLpzgbGBrUMSErs2gzQ" id="arrow" markerHeight="7" markerWidth="7" orient="auto" refX="8" refY="5" viewBox="0 0 10 10"><path data-page-node-id="6kWjkTmuBikVGfla5ZBCuQ" d="M0 0L10 5L0 10z" fill="#0e7490"/></marker>
+          </defs>
+          <!--pnid:EC0D8fmodF5MQJUvIu4dk6--><!-- 环线 -->
+          <path data-page-node-id="dF6a1plQrdvVaz1x75rH69" d="M210 40 C 330 40 380 120 350 210 C 325 285 240 320 150 320 C 70 320 35 250 45 170 C 55 90 120 40 210 40" fill="none" stroke="#a5f3fc" stroke-dasharray="6 6" stroke-width="3"/>
+          <!--pnid:w4w29eBgLbse5Zq418tz8R--><!-- 节点连线箭头 -->
+          <path data-page-node-id="DDplvhWFQFHpF0NQo8tFwg" d="M210 60 L210 100" marker-end="url(#arrow)" stroke="#0e7490" stroke-width="2.5"/>
+          <path data-page-node-id="GWVTj8ODzHm8oZjq41j4By" d="M258 128 L300 150" marker-end="url(#arrow)" stroke="#0e7490" stroke-width="2.5"/>
+          <path data-page-node-id="d3vsQkptVWmknoUGDb0Hbf" d="M320 210 L300 250" marker-end="url(#arrow)" stroke="#0e7490" stroke-width="2.5"/>
+          <path data-page-node-id="XR5nDTLiTnWGrCj1xcBZEW" d="M230 295 L180 300" marker-end="url(#arrow)" stroke="#0e7490" stroke-width="2.5"/>
+          <path data-page-node-id="9VtQnpNgYw29CjUvV24KmO" d="M120 260 L95 215" marker-end="url(#arrow)" stroke="#0e7490" stroke-width="2.5"/>
+          <path data-page-node-id="B1URovYolrAh2SD4bVW8qO" d="M90 160 L130 95" marker-end="url(#arrow)" stroke="#0e7490" stroke-width="2.5"/>
+
+          <!--pnid:6fMAnlFRU3VojDUk9fPkZS--><!-- 节点 -->
+          <g data-page-node-id="uKMdl1SL9THGZxHVCuyP6z">
+            <circle data-page-node-id="1sLrchjIckcEXNBVYPUykF" cx="210" cy="45" fill="#0e7490" r="16"/><text data-page-node-id="XO04qXVaCNGjeQ8SVMBgby" fill="#fff" font-size="12" font-weight="700" text-anchor="middle" x="210" y="50"><!--pnid:MnfnyZDCDqsLZ5tuv6DTFP-->起</text>
+            <text data-page-node-id="Vpgw0gn7bjK9IqMLfqvkCM" fill="#0f172a" font-size="13" font-weight="700" text-anchor="middle" x="210" y="24"><!--pnid:DA3Ug81YlXZIUo9B9ywTs2-->游客中心</text>
+          </g>
+          <g data-page-node-id="4d2Go2cMWpvfufzRLZ7vcM">
+            <circle data-page-node-id="ggNd9gmQXp1du7cXFAOCAc" cx="285" cy="142" fill="#ea580c" r="16"/><text data-page-node-id="osGiRkXb27gJoZXspY83Mx" fill="#fff" font-size="12" font-weight="700" text-anchor="middle" x="285" y="147"><!--pnid:z0s6TtCQtLI5a4bLopjPfr-->庙</text>
+            <text data-page-node-id="twMWN9quodK0rOieVYBlXL" fill="#0f172a" font-size="13" font-weight="700" text-anchor="middle" x="330" y="138"><!--pnid:0cMgS7YaMGbDb0n3PhXudc-->北港庙文化区</text>
+          </g>
+          <g data-page-node-id="fEwNIJWgFg7zwGrLpXZWrZ">
+            <circle data-page-node-id="ATFu3dA7s4GZ7QjRHpiaMU" cx="325" cy="225" fill="#f59e0b" r="16"/><text data-page-node-id="3wal6Ywa3gMKtM7JUNJbqk" fill="#fff" font-size="12" font-weight="700" text-anchor="middle" x="325" y="230"><!--pnid:VOnjcXX38f42a2Ko2Cj7WE-->海</text>
+            <text data-page-node-id="se04KSs8fRLKOjDAKjd4XD" fill="#0f172a" font-size="13" font-weight="700" text-anchor="middle" x="345" y="255"><!--pnid:Pn5tcJaXNqF7X3z5jKDKhu-->赶海滩涂</text>
+          </g>
+          <g data-page-node-id="INU4vSGO9kSuFiMNXknuey">
+            <circle data-page-node-id="yZOHlq0GTJYxHBhYkZe75b" cx="200" cy="305" fill="#0891b2" r="16"/><text data-page-node-id="OyntyHl8dn6HFO0Mfixz0c" fill="#fff" font-size="12" font-weight="700" text-anchor="middle" x="200" y="310"><!--pnid:7A9Z1bgR2iwotZgxX75p03-->鸟</text>
+            <text data-page-node-id="V5sXd0LtCDddbPc3njQ36V" fill="#0f172a" font-size="13" font-weight="700" text-anchor="middle" x="200" y="338"><!--pnid:VcDoyXmRL4NtenAOLgOaI4-->红树林观鸟</text>
+          </g>
+          <g data-page-node-id="e1UAGnGTNz6kq1uuduJsQ9">
+            <circle data-page-node-id="vAlJrfZar7mPyVx0ELoavS" cx="80" cy="245" fill="#155e75" r="16"/><text data-page-node-id="8lnqzyaImrXTUslN6R8B6R" fill="#fff" font-size="12" font-weight="700" text-anchor="middle" x="80" y="250"><!--pnid:3MbWngd2Ll4vXiLr6dv1An-->宿</text>
+            <text data-page-node-id="OnmOh7e546zJxhT6kzMlP6" fill="#0f172a" font-size="13" font-weight="700" text-anchor="middle" x="55" y="278"><!--pnid:LkNwBC9hip4hMK7mPvOfaa-->民宿·餐饮</text>
+          </g>
+          <g data-page-node-id="5JVOk6z0mzvudWoXUq3o9S">
+            <circle data-page-node-id="ZrN1a7armkgISNmVpBYGzp" cx="85" cy="95" fill="#06b6d4" r="16"/><text data-page-node-id="N6xvRg3DcueTbsdkVDxFkM" fill="#fff" font-size="12" font-weight="700" text-anchor="middle" x="85" y="100"><!--pnid:kvjiOK7ZDnLCnmugnNCSel-->购</text>
+            <text data-page-node-id="TG94ttmkT05HMS3MYC733H" fill="#0f172a" font-size="13" font-weight="700" text-anchor="middle" x="78" y="66"><!--pnid:UpZdXdFeKQSOqo00lvzeto-->文创商店</text>
+          </g>
+        </svg>
+        <p data-page-node-id="sjfcvePJprkTrqQHH1yxTs" style="text-align:center; color:#64748b; font-size:13px; margin-top:8px"><!--pnid:A3w7KVPdaBcwyscRcSFjYH-->建议环线游览：游客中心 → 北港庙 → 赶海 → 观鸟 → 民宿餐饮 → 文创购物</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!--pnid:DhEzOvaIdZ0XvsIZXhF1Ro--><!-- 住宿 -->
+<section data-page-node-id="V8ZLadPnkWtzMmRnZpi9pD" id="stay">
+  <div data-page-node-id="GAQMvz03FXp2P1Jb4vn2t3" class="wrap">
+    <div data-page-node-id="EC5871zB5kXFC4VU1USENQ" class="section-head">
+      <span data-page-node-id="3CpPNGG0ePI6GU7sbBG0us" class="eyebrow"><!--pnid:ZM8BJ6MBFzqiYevfxumesT-->Stay</span>
+      <h2 data-page-node-id="dhu89Omi0B5OpvQOTzPHk8"><!--pnid:rEhJ9MZaIs7A29wLBTskqo-->住进海岛的慢时光</h2>
+      <p data-page-node-id="srfbUaJi47Tbj72wMdBWn6" class="section-desc"><!--pnid:SkuP5Lbfdr9xtw1erBCFck-->5 家渔家民宿，节假日入住率超 90%，各有各的格调。</p>
+    </div>
+    <div data-page-node-id="kK7cO8cxpqFfTeZUtqPfBd" class="grid grid-2">
+      <div data-page-node-id="8CoCb7pjf3M5HzgoycMkaC" class="card">
+        <div data-page-node-id="nfwQbiWgqKtUrwjpaPkQHZ" class="icon" style="background:linear-gradient(135deg,#0891b2,#155e75)">
+          <svg data-page-node-id="qS3SJjD7k8vZRyxjUIJh8w" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="24"><path data-page-node-id="K13GGVvAJtLAoUviortl1E" d="M3 20h18M5 20V10l7-5 7 5v10"/><path data-page-node-id="radl8a5IBsvdR0y3jSv6CG" d="M9 20v-5h6v5"/></svg>
+        </div>
+        <h3 data-page-node-id="xqM6mqnbxuY1KBhRAK98OO"><!--pnid:JgYWzFZfVfDQtOkY9nxTfy-->顺苍民宿</h3>
+        <p data-page-node-id="69JG2j5cYWCjopTLEGzehi"><!--pnid:MozM0g89wnEZNEGwgESece-->10 间客房，主打「禅文化」主题，安静雅致。老板裴慧敏本是来赶海的游客，被海岛打动后留了下来，从「游客」变成了「掌柜」。</p>
+        <span data-page-node-id="LpQQgsskfMGE3g8j3XaIUi" class="tag tag-ocean"><!--pnid:Eqv3KhjqFrUGG7KWz04bI5-->禅意 · 10 间客房</span>
+      </div>
+      <div data-page-node-id="asgf6SxIoV9L3hZV6LuvgJ" class="card">
+        <div data-page-node-id="alyGVd7vnFbypGh7ZJmXSJ" class="icon" style="background:linear-gradient(135deg,#f59e0b,#ea580c)">
+          <svg data-page-node-id="HdRC1q3JP8ZwgMMFVVdolX" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="24"><path data-page-node-id="gsvIq9o5oHvpqx9UNvURQ4" d="M3 20h18M4 20V9l8-6 8 6v11"/><path data-page-node-id="1Ru8BmxalY0Vo5XFbM92MR" d="M9 12h6M9 16h6"/></svg>
+        </div>
+        <h3 data-page-node-id="vN0A4PXUMdBxJbr2a1Hin4"><!--pnid:ozfNOf48AzoGzDyc5H4QJB-->红海榄·遁居</h3>
+        <p data-page-node-id="5kgwEw4dT1mPkf1rZxktdY"><!--pnid:OiHpzyBe1Rh9uvqUNayiDW-->以红树林植物「红海榄」命名的新晋民宿，目前试运营中，主打亲近自然的海岛隐居体验。</p>
+        <span data-page-node-id="iQV8Hij64XcItWgS22su79" class="tag tag-sand"><!--pnid:S3jtMiq3iFutSSYlujX4b6-->自然 · 新晋试运营</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!--pnid:d3pvKO4BC4JG3yNEkdycaY--><!-- 文创 -->
+<section data-page-node-id="Vt32nOs9FEx2GSD6FLs3L8" id="ip" style="background:#fff">
+  <div data-page-node-id="4nghb6kJS0D5hi04PUNvNl" class="wrap">
+    <div data-page-node-id="9zO2hRW6MIcAmINUUCeuwd" class="section-head">
+      <span data-page-node-id="smAKkRtKr71udB1KJlGs61" class="eyebrow"><!--pnid:My4ehVRJFlNQfiXq7udwn8-->Souvenir</span>
+      <h2 data-page-node-id="6voCnlaPBW6SnoEKCLhHgG"><!--pnid:5HJ7sLSVrdtznI0CG7gtSn-->鲸北北，一座岛的 IP</h2>
+    </div>
+    <div data-page-node-id="HwjsQXuPYLA3BHXrwBNF62" class="ip-banner">
+      <h3 data-page-node-id="yxhwLpDJpTqATwSu8s8Lko"><!--pnid:YKNSXXj2GipZFwdbPpokX0-->一只鲸，唤醒一座岛</h3>
+      <p data-page-node-id="Xo0zuliSehYnDEKoASOeiG"><!--pnid:JuQygDmwGBRQnylnOupUf4-->北港岛的吉祥物「鲸北北」，灵感来自一段真实故事 —— 多年前，搁浅的巨鲸「海公」被村民合力救助。这份人与海洋的羁绊，被设计成一只可爱的蓝鲸形象，成为海岛最动人的文创符号。</p>
+      <div data-page-node-id="cKH7m2dnHh91YrX3uTWWmN" class="ip-tags">
+        <span data-page-node-id="D4MgvWU0gxMboqOMQph1S6"><!--pnid:mhVLXqUsQoUGk1x5Ccri7a-->冰箱贴</span><span data-page-node-id="039hETFZcFpr5AOa4wbg66"><!--pnid:AoiyxmbJpRjQ9ewQCo3khG-->钥匙扣</span><span data-page-node-id="QQPNVTiIVcg2fD3tCdyvF0"><!--pnid:aPWwCZsELVGeR3qwpnLwDX-->玩偶</span><span data-page-node-id="0Mg0Mnx6AdhlmhU3Euoqh6"><!--pnid:jI6dLr0UZaDOWaMyOktzeh-->T 恤</span><span data-page-node-id="rPlvoUziHYzNg0Qv36H6NC"><!--pnid:MFZBCIGoRbZKOG3PObRiF8-->丝巾</span><span data-page-node-id="NnPXkT5ZtkrQLh7e8DoqvF"><!--pnid:HD0io8N13xT42v7z2koGc7-->帽子</span><span data-page-node-id="tUFlu4zUKrW0zajdnkkzYI"><!--pnid:KmvTuz9PLC4JVJFOFKQCqI-->防晒袖套</span><span data-page-node-id="WqApapk25TwNEjK3VI5RQJ"><!--pnid:vuhBxdOJIib51U7KXfmXpo-->包包</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!--pnid:QeF3Q86JTQWip8iEQ7B3s4--><!-- 页脚 -->
+<footer data-page-node-id="cOirEcxmhQ5XlxlRosphic">
+  <div data-page-node-id="Lq0cEYhIy9xvKWaV5yF0Sl" class="wrap">
+    <div data-page-node-id="KGeqJZxKCoGj8LpaGTv5Pi" class="f-grid">
+      <div data-page-node-id="uSjGbl7xgbwM5xoDNXdx8m">
+        <div data-page-node-id="9uPiAMJEhQA7YCbWdjRCrH" class="f-brand"><!--pnid:hfEL2DWrFYsWhblus2dB69-->北港岛 · 生态海岛慢生活</div>
+        <p data-page-node-id="vcTJQW1EYq5AMU4q10VHqK"><!--pnid:OfWhZH3TUSC0ZcYOwS1VDL-->海口市美兰区演丰镇 · 海文大桥进入海口第一站。<br data-page-node-id="mGlYroJxtXKidpPOgTXwFP"><!--pnid:ioyCPrU2TNpzfghkuV0KDN-->一处红树林环抱、赶海成趣、渔家文化浓厚、鲸北北 IP 出圈的生态海岛目的地。</p>
+      </div>
+      <div data-page-node-id="GoqfpLKHsw3bz0PI8uLBjo">
+        <h4 data-page-node-id="VHn7Lg08kjMFAYdY2FlahR"><!--pnid:gWY10ENnaLGAlKUAz6Lr65-->实用提示</h4>
+        <ul data-page-node-id="xW1T9MO4wZXWl45mvVkcSI">
+          <li data-page-node-id="15kDneqVkA8Mn1DmI1paNc"><!--pnid:9LalNQkSCezzgOeArenFjo-->赶海请关注潮汐，跟随导览员</li>
+          <li data-page-node-id="jMcBLhe6MMYsc6NmPOkiU7"><!--pnid:nsBh0JS0vlgWMhn8p2NTOv-->观鸟建议清晨前往</li>
+          <li data-page-node-id="FXnfr6lzufHcvVzYc9qgeb"><!--pnid:njhUZdv8nHevPf7bfiogYT-->爱护红树林，请勿惊扰候鸟</li>
+          <li data-page-node-id="gSKDVQ0Fv3zPfg1Sgpwg72"><!--pnid:CnQRhTwF95he7K32ivqoJW-->旺季建议提前预订民宿</li>
+        </ul>
+      </div>
+      <div data-page-node-id="7ctwO31uF1GdCwhPc1alK9">
+        <h4 data-page-node-id="AA5j4xVPQFuldUIuXdenHP"><!--pnid:qYju51J0Z6FiYgfuemnzEk-->快速导航</h4>
+        <ul data-page-node-id="7H3N46ep4AMPa44Ffkb1oG">
+          <li data-page-node-id="zwVAsVVs6yGWPw58ovDz8U"><a data-page-node-id="axQnsSvQoIb7xirQ9Pd5bQ" href="#history"><!--pnid:t630sl2Tcmq2CPZhwfBRrI-->岛史</a></li>
+          <li data-page-node-id="HV5vHmRi8PP1WyftkxXg2v"><a data-page-node-id="RJqlEBIRE3wdUjzZt40cBU" href="#food"><!--pnid:QKOO5eqjGW3eHcYDVUSUWm-->美食</a></li>
+          <li data-page-node-id="K2yF5PKND5n3Tu16qzBkDR"><a data-page-node-id="he8W37dAE12Hb49YHKOLH5" href="#activity"><!--pnid:6CeGHz0017QSVtFZH7wxMw-->体验</a></li>
+          <li data-page-node-id="GqyA83mlt2ec9zvij0lPfM"><a data-page-node-id="Q5SgmA86OKX1avqIzb9Du2" href="#route"><!--pnid:KeCWn64DVxGwNQEaxkKMQg-->路线</a></li>
+        </ul>
+      </div>
+    </div>
+    <div data-page-node-id="KuAarS7Gyvrtr62XZGpcIe" class="f-note"><!--pnid:UoZAlbNKEBnct7bJCtBqL6-->本页面为课程展示用途，资料整理自「项目先导课-北港岛」共享知识库，数据截至 2024–2025 年公开报道。</div>
+  </div>
+</footer>
+
+</body>
+</html>

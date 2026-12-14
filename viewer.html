@@ -60,12 +60,15 @@
   }
 
   document.title = work.title + ' · 在线浏览';
+  var src = work.local || work.remote;
   titleEl.innerHTML = '';
   titleEl.appendChild(document.createTextNode(work.title));
   var small = document.createElement('small');
-  try { small.textContent = new URL(work.url).hostname; } catch(e){ small.textContent = ''; }
+  if(work.local && work.remote){ small.textContent = '本站镜像托管 · 原站 ' + (function(){ try { return new URL(work.remote).hostname; } catch(e){ return ''; } })(); }
+  else { try { small.textContent = new URL(work.remote).hostname; } catch(e){ small.textContent = ''; } }
   titleEl.appendChild(small);
-  openEl.href = work.url;
+  openEl.href = work.remote;
+  if(!work.local){ openEl.textContent = '原站打开 ↗'; }
 
   var settled = false;
   var toast = document.getElementById('vtoast');
@@ -86,7 +89,7 @@
     loading.style.display = 'none';
   });
 
-  frame.src = work.url;
+  frame.src = src;
 })();
 </script>
 </body>
